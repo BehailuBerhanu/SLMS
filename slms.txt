@@ -1,0 +1,10 @@
+🚀 Features
+Book Management: Add, remove, search, and display books.
+
+User Management: Register new users and track their borrowed books.
+
+Borrowing Logic: Lend and return books with automated due date calculation (7-day period).
+
+Data Persistence: Save and load library data automatically using library_data.json.
+
+Validation: Prevents borrowing more than 3 books and ensures unique IDs.
